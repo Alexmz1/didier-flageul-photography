@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
+    // TEMPORAIRE : quota Vercel dépassé (402). À retirer au prochain cycle de facturation.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
