@@ -96,6 +96,7 @@ export default function GallerySection() {
                     src={image.src}
                     alt={image.alt}
                     fill
+                    sizes="(min-width: 768px) 256px, 224px"
                     loading="lazy"
                     className="object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-105 group-hover:saturate-110"
                   />

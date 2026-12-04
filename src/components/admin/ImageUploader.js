@@ -253,6 +253,7 @@ export default function ImageUploader({ images, onImagesChange, maxFiles = 1, ed
               src={editingImage.url}
               alt="Image à modifier"
               fill
+              unoptimized
               className="object-contain"
             />
           </div>
@@ -329,6 +330,7 @@ export default function ImageUploader({ images, onImagesChange, maxFiles = 1, ed
               src={previewUrl}
               alt="Prévisualisation"
               fill
+              unoptimized
               className="object-contain"
             />
           </div>

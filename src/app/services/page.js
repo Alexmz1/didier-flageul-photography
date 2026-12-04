@@ -96,7 +96,8 @@ export default function Services() {
                     alt={service.title}
                     width={800}
                     height={500}
-                    quality={100}
+                    quality={85}
+                    sizes="(max-width: 1024px) 100vw, 50vw"
                     loading="lazy"
                     className={`w-full h-[400px] lg:h-[500px] object-cover${service.title === 'Couple' ? ' object-[center_5%]' : ''}`}
                   />

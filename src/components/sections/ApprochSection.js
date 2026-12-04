@@ -13,6 +13,7 @@ export default function PhotographerSection() {
                 alt="Portrait de Didier Flageul"
                 width={800}
                 height={600}
+                sizes="(max-width: 1024px) 100vw, 50vw"
                 loading="lazy"
                 className="w-full h-[400px] sm:h-[500px] lg:h-[600px] object-contain rounded-lg"
               />

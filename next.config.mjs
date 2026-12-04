@@ -15,6 +15,11 @@ const nextConfig = {
         pathname: '/**',
       },
     ],
+    formats: ['image/webp'],
+    deviceSizes: [640, 1080, 1920, 2560],
+    imageSizes: [128, 256, 384],
+    qualities: [85],
+    minimumCacheTTL: 2678400, // 31 jours
   },
 };
 
