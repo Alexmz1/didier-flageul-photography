@@ -66,7 +66,8 @@ export default function ShootingSection() {
                   alt={shooting.title}
                   width={400}
                   height={320}
-                  quality={100}
+                  quality={85}
+                  sizes="(max-width: 768px) 100vw, 400px"
                   loading="lazy"
                   className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105${shooting.title === 'Séance Couple' ? ' object-[center_5%]' : ''}`}
                 />

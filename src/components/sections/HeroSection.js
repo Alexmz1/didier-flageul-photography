@@ -73,6 +73,8 @@ export default function HeroSection() {
               src={image.src}
               alt={image.alt}
               fill
+              sizes="100vw"
+              quality={85}
               priority={index === 0}
               className="object-cover object-center filter brightness-75 contrast-110"
             />
